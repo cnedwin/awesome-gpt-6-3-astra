@@ -10,7 +10,7 @@ A curated gallery of **public GPT-6.3 Astra use cases** — games, 3D / Blender 
 
 **GPT-6.3 Astra** was released by OpenAI on **December 11, 2026** (US date; the official [@OpenAI launch post](https://x.com/OpenAI/status/2131466959531442389) went out at 2026-12-11 19:11 UTC, i.e. 2026-12-12 03:11 Asia/Shanghai). Per the [official launch post](https://openai.com/index/introducing-gpt-6-3-astra/), it is OpenAI’s “new flagship model for your hardest work” and “sets a new frontier across coding, visual design, and professional work”; for the first time Astra can “perceive motion and sound directly,” and the release introduces **persistent mode** in Codex and the Responses API. This list tracks public use cases that **explicitly name GPT-6.3 Astra** (or an unambiguous spelling such as `GPT 6.3 Astra`, `Astra 6.3` or `gpt-6.3-astra`). Neighboring models (GPT-6 Astra, GPT-6.2 Astra, or plain “GPT-6”) without “6.3” are out of scope.
 
-Gallery snapshot: **117** curated use cases (107 X · 7 GitHub · 3 Hacker News), plus 5 official sources and a Videos section of 73 creator posts. Last audit: **2026-12-12** (Asia/Shanghai, UTC+8; hourly round 2).
+Gallery snapshot: **162** curated use cases (147 X · 11 GitHub · 4 Hacker News), plus 5 official sources and a Videos section of 109 creator posts. Last audit: **2026-12-12** (Asia/Shanghai, UTC+8; hourly round 3).
 
 ---
 
@@ -76,6 +76,8 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [SUNBREAK ULTRA — realistic Super Contra-style shooter](https://x.com/owendesign/status/2131575410236465263) — Asked Astra 6.3 in Codex for a game similar to the childhood Super Contra but with more realistic graphics; “Pretty insane this was ONE PROMPT”. **[Live demo](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/)** (@owendesign)
 - [ASTRAL STRIKE — orbital 3D shooter](https://x.com/mimitabu_lobe/status/2131615985992097945) — Japanese: asked GPT-6.3 Astra from bed for a Star Wars-like space battle game; intercept enemy formations above orbit and destroy a giant flagship. Touch, mouse and keyboard. **[Live demo](https://astral-strike-orbit7.blissfulsloth3.chatgpt.site)** (@mimitabu_lobe)
 - [AGAIN. The Pelican Test — pelican horror game](https://x.com/PikoCosmicPanda/status/2131619270828454092) — “what if the pelican was tired of being a benchmark? used GPT-6.3 Astra to make a little horror game about it.” Short 3D survival horror game. **[Live demo](https://again-the-pelican-test.vercel.app/)** (@PikoCosmicPanda)
+- [BAJAMAR — Estación 09 — ultra-realistic FPS from one prompt](https://x.com/JuanjoSC/status/2131678778355077358) — Spanish: one prompt in GPT-6.3 Astra — “MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4” — 25 minutes, 1% of the $200 Codex quota. Demo page title “BAJAMAR — Estación 09”. **[▶ Play](https://juanjosc.es/bajamar/Bajamar.html)** (@JuanjoSC)
+- [ARCWAKE / BREAKWATER — drone-swarm FPS](https://x.com/hinata877889737/status/2131683801059438799) — Japanese: had GPT-6.3 Astra make an FPS; single-player fight against a drone swarm, dash into enemy bullets to deflect them, boss after three waves; playable in the browser. **[▶ Play](https://arcwake-breakwater.hinata2490.chatgpt.site)** (@hinata877889737)
 
 ### Explorable worlds and living sims
 
@@ -96,6 +98,10 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [九龙城寨 · 雨夜 — walkable 1994 Kowloon Walled City](https://x.com/agentyun/status/2131647357418889453) — “GPT-6.3 Astra rebuilt 1994 Kowloon Walled City purely in code—0 models, 0 textures, 0 stock audio.” Walkable 3D world in a single 779.5 KB HTML file. Repo: https://github.com/duliangkuan/kowloon-walled-city **[Live demo](https://kowloon.dufengyun.xyz)** (@agentyun)
 - [漫游保定府 — Qing-era Baoding (1894) rebuilt in 3D](https://x.com/jev_chat/status/2131646467391832409) — Rebuilt Baoding city of 132 years ago in 39 minutes: 2.43 km² 3D old city, 6,904 houses, 16,284 trees and 30 visitable spots in one HTML file under 5 MB. Author names GPT-6.3 Astra; demo linked in the author's reply. **[Live demo](https://jiegex.com/baoding/)** (@jev_chat)
 - [Slopwater — game built by GPT-6.3 Astra (Hacker News)](https://news.ycombinator.com/item?id=50860930) — HN submission titled “Slopwater – a game built by GPT-6.3 Astra”, linking the playable page. **[Live demo](https://games.tslop.org/slopwater/)** (ebukadev (Hacker News))
+- [Afterlight · Piscine des Ormes — browser graphics demo](https://x.com/Dimillian/status/2131676819099361417) — “Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra.” Started as a cleanroom global illumination implementation and went further. Posted 17:05 (Asia/Shanghai). **[▶ Play](https://afterlight-piscine-des-ormes.openai.chatgpt.site/)** (@Dimillian)
+- [Market Street · San Francisco, 1906 — walkable historical city](https://x.com/deepwhitman/status/2131682853608145386) — Recreation of San Francisco in 1906 before the earthquake: started with Claude Fable 5.2, then handed to GPT-6.3 Astra for more detail and immersion. 279 mapped frontages, NPCs drawing on 1906 newspapers, cable car, multiplayer. **[▶ Play](https://sf1906.us.shiptiffin.app)** (@deepwhitman)
+- [Le Pli — folding Paris street from Inception, playable 3D scene](https://x.com/reivorien/status/2131687175733579963) — “One-shotted the folding Paris street from Inception as a playable 3D scene with GPT-6.3 Astra Persistent.” No Three.js or assets; 73 Blender meshes, custom WebGL 2 engine and audio synth, 1.69M tris in one 7.42 MB HTML file. Demo link in the author reply. **[▶ Play](https://reivorien.github.io/le-pli/)** (@reivorien)
+- [Where the Rill Bends — Rust + wgpu village study (GitHub)](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) — Folder README header: “Astra 6.3 · Windows x64 · Rust 2024 · wgpu”. Camera-controlled village environment study with three residents; layout referenced from a Nano Banana 3 image. Windows build, no browser demo. (octopus7 (posted on X by @jurlycat))
 
 ### Action, RPG and adventure
 
@@ -111,6 +117,7 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [旧整備線 — voxel mecha mock battle](https://x.com/yashiya001/status/2131597191823421695) — “GPT-6.3 Astra制作！” Voxel mecha mock battle with boost dash and jump; solo CPU battle or two-player versus, controller support. **[Live demo](https://siding-seven-mecha.msz006c1c2.chatgpt.site)** (@yashiya001)
 - [潮汐战境 · TIDEFALL — 5v5 three-lane MOBA](https://x.com/jev_chat/status/2131647172814974994) — Game planned and built in 23 minutes, following @FuSheng_0306's 5-minute web MOBA; promo video recorded and edited by the model. Author names GPT-6.3 Astra; demo link in the author's reply and a later post. **[Live demo](https://jiegex.com/tidefall/)** (@jev_chat)
 - [Skybound · Starwake — Godot endless runner demo](https://x.com/CyberSlopFM/status/2131668538020794438) — “I used GPT-6.3 Astra in my workflow with ChatGPT and Codex to build Skybound in Godot.” Dive through a giant ring toward a collapsing bridge; catch 3 violet stars and reach 500 m. **[Live demo](https://skybound-starwake.tinyrain33.chatgpt.site)** (@CyberSlopFM)
+- [Chicken Run • Rooftop Rumble — 3D chicken battle royale](https://x.com/essjaykay755/status/2131683347063845322) — “gpt 6.3 astra is actually nuts. gave it a vague prompt and it one shotted an entire 3D chicken battle royale”, with a play link. **[▶ Play](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site)** (@essjaykay755)
 
 ### Racing, terrain and strategy
 
@@ -123,6 +130,9 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [Serra do Sol · Uno Mille EP 1996 — 174 KB driving game](https://x.com/ViktorKav/status/2131534226776285560) — Portuguese: updated the Uno Mille 96 with a ladder on the roof for GPT-6.3 Astra; the Claude Fable 5.2 version was 603 KB, the Astra one 174 KB. One HTML file, no engine; engine sound and soundtrack generated in code. Demo linked in the author's reply. **[Live demo](https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/)** (@ViktorKav)
 - [Harbor GT / Aftertide — harbor drift racing](https://x.com/Famingg1/status/2131559216179769812) — “GPT-6.3 Astra spent 10 minutes building the first playable version of this racing game. No Unity. No Unreal Engine. Just code.” Demo linked in the author's reply. **[Live demo](https://harbor-gt-production.up.railway.app/)** (@Famingg1)
 - [Breakridge — open-source downhill run](https://x.com/rehan_shei/status/2131575007763660863) — “gpt 6.3 astra built this in 25mins and took less than 1% of my weekly usage!” Fully open source and playable on Patch. **[Live demo](https://patch.gg/play/rehan/breakridge)** (@rehan_shei)
+- [Apex GP · Alpine Grand Prix — F1-style racing game](https://x.com/camdsmith/status/2131679759025496197) — “My shot with GPT-6.3 Astra, it wasn’t one shot but its actually a pretty fun f1 style game.” About 40 minutes; played from a Sites page. **[▶ Play](https://apex-gp-alpine-circuit.humaie-0164.chatgpt.site/)** (@camdsmith)
+- [Sunflower Drive — Van Gogh-inspired driving game](https://x.com/looper_in_time/status/2131687745214914763) — Persian: a game made in 20 minutes with GPT 6.3 Astra, everything built by the model without image APIs, inspired by Van Gogh’s paintings. **[▶ Play](https://sepehr071.github.io/sunflower-drive)** (@looper_in_time)
+- [Sproutkeep — original tower defense in the style of Plants vs. Zombies](https://x.com/gray_create/status/2131689113988509889) — Asked GPT-6.3 Astra for a web Plants vs. Zombies; it declined on copyright and redesigned characters and art into an original tower defense: 28 minutes, 9 levels, with music and sound. Linked site lists Sproutkeep, a 9-level tower defense. **[▶ Play](https://worklater.games/sproutkeep/)** (@gray_create)
 
 ### Puzzle, physics toys and pixel experiments
 
@@ -138,6 +148,8 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [メカトロニクス競技体験 Sta.1 — mechatronics competition simulator](https://x.com/lorenics_ceo/status/2131632253126205671) — Japanese: simulator to experience the WorldSkills mechatronics competition, made with GPT-6.3 Astra. **[Live demo](https://mechatronics-sta1.kento-0720.chatgpt.site)** (@lorenics_ceo)
 - [WindArt — ten browser interactive works (GitHub)](https://github.com/tingfeng347/windart) — Repository description: “WindArt 收录了我用 GPT-6.3-Astra 生成的网页互动作品” — ten browser pieces including flower breeding, a drum-track turntable, postcards, pottery, a miniature rail town and a blueprint handheld. **[Live demo](https://tingfeng347.github.io/windart/)** (tingfeng347)
 - [Curling game](https://x.com/fandaflames/status/2131674185399222742) — “I asked GPT-6.3 Astra if it could build me a curling game. So it did.” No playable link in the post. (@fandaflames)
+- [深海幽光 — deep-sea jellyfish colony](https://x.com/oneruofeng/status/2131678885054157310) — Lowest reasoning level of GPT-6.3 Astra, Three.js deep-sea jellyfish colony: draw light trails to guide them, long-press to gather; underwater light and original soundtrack. **[▶ Play](https://model-lab.wangruofeng007.com/cases/deep-sea/)** (@oneruofeng)
+- [Hyde • San Francisco Ball Lab — ball rolling in WebAssembly text](https://x.com/notf/status/2131681866696835389) — Japanese: a program that just rolls a ball down a slope; asked Astra 6.3 to write it in WebAssembly text without Rust. 3D rendering, physics and sound; Wasm about 16 KB. **[▶ Play](https://hyde-street-ball-lab.notf0208.chatgpt.site/)** (@notf)
 
 ---
 
@@ -164,6 +176,15 @@ Blender reconstructions, 3D assets and interactive WebGL scenes.
 - [New York block reflected in a truck — Blender 3D](https://x.com/higgsfield_ai/status/2131675348559700403) — “we built a whole New York block in 3D just to reflect it in a truck. GPT-6.3 Astra + Blender + Higgsfield.” (@higgsfield_ai)
 - [Mohist Mechanical City built in code](https://x.com/shenghao_cc/status/2131675343727779906) — “I had GPT-6.3 Astra build a Mohist Mechanical City using code”. (@shenghao_cc)
 - [Milky Way modeled in Blender](https://x.com/wei_xiao65473/status/2131675210697081227) — “GPT 6.3 Astra用blender建模的银河系”; says it ran ultra + 1.5x and used 40% of the Plus five-hour quota. (@wei_xiao65473)
+- [Wukong in a browser tab — procedural Monkey King (GitHub)](https://x.com/maoruibin626/status/2131686131200917625) — “I built Wukong with Astra 6.3 + ForgeAX. One 192 KB HTML file generates all 44 parts offline.” Open-source WebGL 2 character demo, about 1.33M triangles; repository README describes the “Astra 6.3 film”. **[Live demo](https://github.com/maoruibin001/wukong-web)** (@maoruibin626)
+- [Dragon flying over the Great Wall — 3D web scene](https://x.com/DeaglePc/status/2131684682123313172) — Asked GPT 6.3 Astra for a 3D web page of a dragon flying over the Great Wall, with sunny, rainy, snowy and night weather and changeable dragon colors; Three.js + Blender, about 2 hours. Says GitHub and demo links will follow. (@DeaglePc)
+- [Sydney Harbour • Brick Walk — Lego-style Sydney](https://x.com/anthonygahdmar/status/2131688373664493744) — “Astra 6.3 one shotted this Lego land of Sydney”, linking the demo page “Sydney Harbour • Brick Walk”. **[Live demo](https://sydney-harbour-at-first-light.anthonygahdmar.chatgpt.site)** (@anthonygahdmar)
+- [Distracted Boyfriend, now in 3D](https://x.com/taiyo_ai_gakuse/status/2131688454618853837) — “Distracted Boyfriend, now in 3D. (GPT-6.3-Astra)”. Demo page title: すれ違う三人の街角｜立体ビュー. **[Live demo](https://glance3d.pages.dev/)** (@taiyo_ai_gakuse)
+- [Interactive EUV lithography chamber in Three.js](https://x.com/quanminqingdi/status/2131685767865106826) — Interactive 3D EUV lithography chamber written in pure code with GPT-6.3 Astra: 1,483 lines of Three.js (68.9 KB), no external models or textures, 1.17M triangles, ~59 FPS; three self-review rounds after a flawed first pass. (@quanminqingdi)
+- [Twin Peaks Black Lodge — red room in one HTML file](https://x.com/theater1518/status/2131687890237178020) — Japanese: had GPT-6.3 Astra recreate the red room from Twin Peaks from one reference image; no Blender, external models or image assets, all code, one HTML file. (@theater1518)
+- [Sunset voyage — 577 KB offline HTML sailing scene](https://x.com/zhusenze_xyz/status/2131688176150610278) — GPT-6.3 Astra (Extra High): 577 KB single offline HTML, no imported models or textures; Three.js procedural hull and rigging, 12 Gerstner wave sets in GLSL, GPU wake foam. (@zhusenze_xyz)
+- [3D modeling with 6.3 Astra plus C++](https://x.com/jurilog/status/2131682310407999698) — Japanese: ChatGPT 3D modeling used to be poor, but combining 6.3 Astra with C++ improves it a lot and moves past the primitive-shape habit. (@jurilog)
+- [Periapsis — black hole flight simulator (GitHub)](https://github.com/michael-haufschild-gib/blackhole) — README: “Periapsis — Quick test of GPT 6.3 Astra. This isn’t a serious physics simulation.” Page title “Periapsis • Black hole flight simulator”; no GitHub Pages demo. (michael-haufschild-gib)
 
 ---
 
@@ -194,6 +215,18 @@ Short films, trailers and demos written as code.
 - [One-prompt animation](https://x.com/ceoico/status/2131675368029385011) — “GPT 6.3 Astra is genuinely the first model that's able to create animations like this with 1 prompt.” (@ceoico)
 - [洛神赋 ink painting drawn stroke by stroke — time-lapse](https://x.com/goldengrape/status/2131675440075129179) — Prompt asks a GPT 6.3 astra sub-agent to generate a Chinese ink painting of a lady from 《洛神赋》, then make a time-lapse video showing the brush drawing it in order. (@goldengrape)
 - [Marriott Amex Premium intro video with a sheep character](https://x.com/travel_lover111/status/2131675230955618526) — Japanese: had GPT6.3-Astra make an intro video for the Marriott Amex Premium with no script or assets provided; a cute sheep character appeared. Author notes some parts need polishing. (@travel_lover111)
+- [SAKURA — 花の記憶 — Three.js × GLSL animation](https://x.com/shotatykr/status/2131687346731168058) — Japanese: made with GPT-6.3-Astra; one AI-generated still as background, petal paths, water reflections and light in Three.js × GLSL, music synthesized in code, no video generation AI. (@shotatykr)
+- [Code-drawn winter scene — one 22 KB HTML file](https://x.com/geeorgey/status/2131686871210316086) — Japanese: “もうわけわからんすぎるな by GPT-6.3 Astra”; no image generation, photos or image assets; tree branches, town, illumination, 1,520 snow particles and painterly texture all computed; one ~22 KB HTML file, works offline. (@geeorgey)
+- [《龟兔赛跑》 — SVG continuous animation with music](https://x.com/ZhengHaoQVQ/status/2131686733419003982) — Used GPT-6.3 Astra to write a continuous SVG animation of the tortoise and the hare, storyboard to motion, with music generated by the model. (@ZhengHaoQVQ)
+- [Hangzhou city beat-synced promo — 30 seconds, 38 shots](https://x.com/Elleelledu/status/2131686799483548040) — Recreated the viral China city beat-synced film with GPT-6.3 Astra: planning, storyboard, stills, effects, transitions and edit all by AI; no video generation model, lake ripples and steamer vapor written in code; 30 s, 38 shots. (@Elleelledu)
+- [鹈鹕的一生 — 20-second pelican history across art styles](https://x.com/RainG999/status/2131679156215947339) — “GPT-6.3 Astra 写满了鹈鹕的一生！！！” 20 seconds: hatching from rock art, swimming through ink wash, flying out of oil painting, from 2D to 3D. (@RainG999)
+- [《桃花源记》 — 30-second Blender film](https://x.com/sencode/status/2131685246672445912) — GPT-6.3 Astra operated local Blender to make a 30-second film of 《桃花源记》: modeling, camera, rendering and music, 5% of the Plus weekly quota. (@sencode)
+- [《一朵云的诞生》 — 60-second children’s science animation in Blender](https://x.com/xlcchun114zp114/status/2131687729834647844) — Had 6.3 Astra make a 60-second children’s science animation from scratch; it wrote generation and rendering code and drove local Blender for storyboard, modeling, rigging, camera, music and rain sound; 4K, about 10 minutes. (@xlcchun114zp114)
+- [《团团巷的怪订单》 — children’s animation](https://x.com/kayshen_xu/status/2131688139937009704) — “用 GPT-6.3 Astra 做了一部儿童动画《团团巷的怪订单》”: a ladybug buys three pairs of rain boots; hides math, Chinese and English lessons in the animation. (@kayshen_xu)
+- [“就剩一个 Bug 了” — 24-second office horror short](https://x.com/egao_dene/status/2131690271704539207) — GPT-6.3 Astra turned “just one bug left, then I’m off” into a 24-second office horror short; character modeling, animation, music and sound all done in code. (@egao_dene)
+- [ほぼホワイト社 — episodes 6–10 (sequel)](https://x.com/Evil_and_Cheat/status/2131675428180152404) — Japanese: sequel (episodes 6–10) of ほぼホワイト社; asked GPT-6.3 Astra for a slightly sharper tone. Continues the author’s own episodes 1–5 post (16:12 Asia/Shanghai). (@Evil_and_Cheat)
+- [三体水滴末日战役 — Three-Body droplet battle video](https://x.com/litsen/status/2131687461088870526) — “用GPT 6.3 Astra生成的三体水滴末日战役~~”; author notes it was not generated at the highest level. (@litsen)
+- [3D animation with Three.js and a custom C++ renderer](https://x.com/GeekyDamian/status/2131688244924362867) — “Made these 3D animation with GPT 6.3 Astra using Three.js, a custom C++ renderer and AI generated narration.” Two videos. (@GeekyDamian)
 
 ---
 
@@ -203,6 +236,8 @@ Model watches or listens, then rebuilds or explains.
 
 - [Whiteboard walkthrough video → interactive mockup](https://x.com/trq212/status/2131482656366121032) — Recorded a video drawing mockups on a whiteboard and talking over the user flow; “Astra made it into a fully interactive mockup.” Quotes the @OpenAIDevs launch post. (@trq212)
 - [Messi goal analysis → video explainer with voiceover](https://x.com/TheMoustafa_/status/2131471102853722370) — Gave GPT-6.3 Astra a video of Messi's goal against Egypt; asked where the defense went wrong, to grade players and make a video explainer with arrows and voiceover. Says editing, highlights, voiceover and piano score were done by Astra. (@TheMoustafa_)
+- [Hidden handwritten messages decoded from video and audio](https://x.com/techguyver/status/2131599554143510807) — “gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply using video + audio footage”. Linked from Hacker News item 50863793. (@techguyver)
+- [Which click is in sync? — audio-video sync check](https://x.com/xixi122098/status/2131683856353047017) — Two of three clicks were deliberately mistimed; “GPT-6.3 Astra got one of the three wrong.” Asks viewers which click lines up with the Crop button turning orange. Demo page says GPT-6.3 Astra judged 2 of 3 clips correctly. **[Live demo](https://click-check.fresh-finch-6370.chatgpt.site)** (@xixi122098)
 
 ---
 
@@ -217,6 +252,7 @@ Sites, UI experiments and app rebuilds.
 - [Lamborghini drawn in pure SVG](https://x.com/theaidesk_/status/2131514362682544597) — “Asked GPT-6.3 Astra to draw a Lamborghini in pure SVG. One prompt. Zero edits.” (@theaidesk_)
 - [Web to App — website rebuilt as a native mobile app](https://x.com/chddaniel/status/2131518232662315179) — “GPT-6.3 Astra controls your Mac to rebuild the original website as a native mobile app, then submits it to the app stores.” Product demo. (@chddaniel)
 - [大模型编年史 · LLM Chronicle — 2022–2026 timeline site](https://x.com/DadiGuaus/status/2131669047368728601) — “用astra6.3做了个「大模型编年史」网站。2022-2026 所有的大模型事件”. **[Live demo](https://llm-chronicle-archive-cn.blond-owlet-4993.chatgpt.site)** (@DadiGuaus)
+- [Interactive 3D product customization site](https://x.com/Akki_AI7/status/2131684775589269706) — Japanese: had GPT-6.3 Astra build a touchable 3D product customization site; no external 3D assets, metal and leather textures in code, exploded view opening to the driver inside. (@Akki_AI7)
 
 ---
 
@@ -229,6 +265,9 @@ Songs, generative audio and interactive radio.
 - [INCISION — contemporary classical piece (GitHub)](https://github.com/topoftree/gpt-contemporary-classical-) — Repository description: “gpt 6.3 astra made contemporary classical music.” 4:08 prepared-piano piece with interactive graphic score and MP3. (topoftree)
 - [Moth Radio — The Night Service](https://x.com/novocrypto/status/2131536197684019299) — No-prompt session: Astra 6.3 made a moth radio with tuneable stations plus a foldable print story. Author names Astra 6.3. **[Live demo](https://moth-radio-night-band.fondagate65.chatgpt.site)** (@novocrypto)
 - [《一点声音》 — procedural sound effects, music and motion](https://x.com/FygwFkjn5UnYkHN/status/2131675341035078077) — “GPT 6.3 Astra《一点声音》；纯程序化音效+音乐+动效”. (@FygwFkjn5UnYkHN)
+- [From 78 rpm to MIDI — Rachmaninoff and Armstrong (Hacker News)](https://news.ycombinator.com/item?id=50862577) — HN comment: tested GPT-6.3 Astra’s audio capability by converting two noisy 78 rpm recordings into MIDI and playing them in GarageBand. Result page: GPT-6.3 Astra Medium; Rachmaninoff’s 1923 Chopin Mazurka and Armstrong’s 1933 “Swing, You Cats”. **[Live demo](https://www.gally.net/temp/20261212-old-recordings-to-midi/index.html)** (tkgally (Hacker News))
+- [“That Band” from BOCCHI THE ROCK! transcribed to MIDI](https://x.com/nonunsaram/status/2131674999551603106) — “I used GPT-6.3 Astra to transcribe ‘That Band’ from BOCCHI THE ROCK! Ep. 8, then refined it using fan-made tabs and performance videos. 100% MIDI playback.” (@nonunsaram)
+- [『世界を変えるはずだった僕らへ』 — song with Suno](https://x.com/keijitakeda/status/2131687200593211467) — Japanese: song 『世界を変えるはずだった僕らへ』 by GPT-6.3 Astra + Suno; had it fix some mispronounced parts. (@keijitakeda)
 
 ---
 
@@ -237,6 +276,10 @@ Songs, generative audio and interactive radio.
 Proofs and formalization.
 
 - [Grekos's typical order — proof and Lean 4 formalization (GitHub)](https://github.com/mk03133-netizen/grekos-typical-order) — README: GPT-6.3 Astra, working through Codex, developed the argument, wrote the exposition and formalized the proof in Lean 4; limit S(h)/h = 2. (mk03133-netizen)
+- [Erdős problem 708 — 2n bound for interval products with Lean proof (GitHub)](https://github.com/Rian-T/erdos-708) — README: “I worked on Erdős problem 708 with GPT Astra 6.3.” Argument and Lean files shared for checking; concludes g(n) ≤ 2n. (Rian-T)
+- [Four encrypted telegrams from the Slovak National Uprising (GitHub)](https://github.com/OndrejKunc/slovak-uprising-1944) — README: “I used GPT-6.3 Astra to help decipher all four.” 1944 Slovak Foreign Ministry coded telegrams to Bern and Stockholm; keys recovered from a telegram filed fourteen months earlier. (OndrejKunc)
+- [γ(Q₇₅) = 39 — queen domination number with Lean 4 proof (GitHub)](https://x.com/dwt6734_/status/2131680711598125120) — “γ(Q₇₅) = 39. Fully formalized in Lean 4. The proof, formalization and paper were developed extensively with Astra 6.3.” Settles the 38-or-39 question left open in 2001. **[Live demo](https://github.com/dwt6734/queen-domination-75)** (@dwt6734_)
+- [astro-tree-rs — astrophysics dendrogram code ported to Rust (GitHub)](https://x.com/yonidavidson/status/2131683116062257597) — “GPT-6.3 Astra helped me port astrophysics code to Rust. 10.5 seconds → 0.43 seconds. Same 431 structures. 24× faster.” **[Live demo](https://github.com/yonidavidson/astro-tree-rs)** (@yonidavidson)
 
 ---
 
@@ -246,6 +289,8 @@ Head-to-head against neighboring models.
 
 - [Glass pool in Three.js — Fable 5.2 vs GPT-6.3 Astra](https://x.com/MrTacticalX/status/2131496869192769783) — Same prompt, both on High, both built solo in Three.js; author reports 1 hr 30 min / $38.15 for Fable 5.2 and 36 min / $12.47 for Astra 6.3. (@MrTacticalX)
 - [Strange Loops — GPT-6.3 Astra vs Gemini GEB video and playgrounds (Hacker News)](https://news.ycombinator.com/item?id=50862998) — Show HN. Project page: GPT-6.3 Astra (max reasoning) single-shot, unedited 6m22s code-rendered Gödel, Escher, Bach video essay plus a six-experiment interactive field guide, published for comparison with Gemini's build. **[Live demo](https://www.signalandnoise.email/projects/geb-astra/)** (synthiacipher (Hacker News))
+- [Four exercises — GPT 6.3 Astra vs GPT 6.2 Astra vs Claude Opus 5.5](https://x.com/youkyi/status/2131687799799599394) — French: gave the same four exercises to GPT 6.3 Astra, GPT 6.2 Astra and Claude Opus 5.5: landing page, WebGL space station, 30 s motion design, Rafale Marine in 3D. **[Live demo](https://test-ai.youkyi.fr)** (@youkyi)
+- [Clockwork phoenix and koi — GPT-6.3 Astra vs GPT-6.2 Astra vs Claude Fable 5.2](https://x.com/chatcutapp/status/2131690202489831911) — Same 3D prompts given to GPT-6.3 Astra, GPT-6.2 Astra and Claude Fable 5.2 in ChatCut Desktop: a stained-glass clockwork phoenix and a Kyoto lantern clockwork koi, shown side by side; 100% code. (@chatcutapp)
 
 ---
 
@@ -326,6 +371,42 @@ Creator posts with demo video — credited to each author. Some items also appea
 - [Marriott Amex intro video](https://x.com/travel_lover111/status/2131675230955618526) — Intro video featuring a sheep character. (@travel_lover111)
 - [《一点声音》](https://x.com/FygwFkjn5UnYkHN/status/2131675341035078077) — Piece with procedural sound effects, music and motion. (@FygwFkjn5UnYkHN)
 - [Curling game](https://x.com/fandaflames/status/2131674185399222742) — Gameplay of the curling game. (@fandaflames)
+- [BAJAMAR FPS](https://x.com/JuanjoSC/status/2131678778355077358) — Gameplay and trailer of the BAJAMAR FPS. (@JuanjoSC)
+- [ARCWAKE / BREAKWATER drone FPS](https://x.com/hinata877889737/status/2131683801059438799) — Gameplay of the drone-swarm FPS. (@hinata877889737)
+- [Afterlight demo](https://x.com/Dimillian/status/2131676819099361417) — Browser demo of Afterlight. (@Dimillian)
+- [San Francisco 1906](https://x.com/deepwhitman/status/2131682853608145386) — Walk through the reconstructed 1906 city. (@deepwhitman)
+- [Le Pli folding street](https://x.com/reivorien/status/2131687175733579963) — Playable folding Paris street scene. (@reivorien)
+- [Chicken Run Rooftop Rumble](https://x.com/essjaykay755/status/2131683347063845322) — Gameplay of the chicken battle royale. (@essjaykay755)
+- [Apex GP racing](https://x.com/camdsmith/status/2131679759025496197) — F1-style racing gameplay. (@camdsmith)
+- [Sunflower Drive](https://x.com/looper_in_time/status/2131687745214914763) — Gameplay of the Van Gogh-inspired driving game. (@looper_in_time)
+- [Deep-sea jellyfish colony](https://x.com/oneruofeng/status/2131678885054157310) — Interactive jellyfish colony. (@oneruofeng)
+- [Hyde ball lab](https://x.com/notf/status/2131681866696835389) — Ball rolling down a slope. (@notf)
+- [Wukong procedural character](https://x.com/maoruibin626/status/2131686131200917625) — Procedural Wukong character demo. (@maoruibin626)
+- [Dragon over the Great Wall](https://x.com/DeaglePc/status/2131684682123313172) — Dragon flying over the Great Wall with weather changes. (@DeaglePc)
+- [Distracted Boyfriend in 3D](https://x.com/taiyo_ai_gakuse/status/2131688454618853837) — 3D version of the Distracted Boyfriend meme scene. (@taiyo_ai_gakuse)
+- [EUV lithography chamber](https://x.com/quanminqingdi/status/2131685767865106826) — Interactive EUV lithography chamber. (@quanminqingdi)
+- [Twin Peaks red room](https://x.com/theater1518/status/2131687890237178020) — Walk into the red room in the browser. (@theater1518)
+- [Sunset voyage](https://x.com/zhusenze_xyz/status/2131688176150610278) — Sailing ship at sunset. (@zhusenze_xyz)
+- [3D modeling with C++](https://x.com/jurilog/status/2131682310407999698) — 3D modeling result. (@jurilog)
+- [SAKURA — 花の記憶](https://x.com/shotatykr/status/2131687346731168058) — Petal animation over water. (@shotatykr)
+- [Code-drawn winter scene](https://x.com/geeorgey/status/2131686871210316086) — Winter scene drawn entirely in code. (@geeorgey)
+- [Tortoise and hare SVG animation](https://x.com/ZhengHaoQVQ/status/2131686733419003982) — SVG animation of the tortoise and the hare. (@ZhengHaoQVQ)
+- [Hangzhou city promo](https://x.com/Elleelledu/status/2131686799483548040) — Beat-synced Hangzhou promo film. (@Elleelledu)
+- [Life of the pelican](https://x.com/RainG999/status/2131679156215947339) — Pelican across art history. (@RainG999)
+- [桃花源记 Blender film](https://x.com/sencode/status/2131685246672445912) — Blender film of 桃花源记. (@sencode)
+- [Birth of a cloud](https://x.com/xlcchun114zp114/status/2131687729834647844) — Children’s science animation about clouds. (@xlcchun114zp114)
+- [团团巷的怪订单](https://x.com/kayshen_xu/status/2131688139937009704) — Children’s animation. (@kayshen_xu)
+- [Office bug horror short](https://x.com/egao_dene/status/2131690271704539207) — Office horror short about one last bug. (@egao_dene)
+- [ほぼホワイト社 episodes 6–10](https://x.com/Evil_and_Cheat/status/2131675428180152404) — Sequel episodes of the short drama. (@Evil_and_Cheat)
+- [Three-Body droplet battle](https://x.com/litsen/status/2131687461088870526) — Droplet battle video. (@litsen)
+- [3D animation with Three.js and C++](https://x.com/GeekyDamian/status/2131688244924362867) — 3D animation with narration. (@GeekyDamian)
+- [Hidden handwriting decoding](https://x.com/techguyver/status/2131599554143510807) — Decoding hidden handwriting from pen motion and sound. (@techguyver)
+- [Click sync check](https://x.com/xixi122098/status/2131683856353047017) — Guess which click is in sync. (@xixi122098)
+- [3D product customizer](https://x.com/Akki_AI7/status/2131684775589269706) — Interactive 3D product customization site. (@Akki_AI7)
+- [Bocchi the Rock MIDI transcription](https://x.com/nonunsaram/status/2131674999551603106) — MIDI playback of the transcribed song. (@nonunsaram)
+- [Song by GPT-6.3 Astra + Suno](https://x.com/keijitakeda/status/2131687200593211467) — Song playback. (@keijitakeda)
+- [astro-tree-rs Rust port](https://x.com/yonidavidson/status/2131683116062257597) — Demo of the Rust port. (@yonidavidson)
+- [Clockwork 3D comparison](https://x.com/chatcutapp/status/2131690202489831911) — Side-by-side comparison of three models. (@chatcutapp)
 
 ---
 
