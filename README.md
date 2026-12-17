@@ -153,6 +153,7 @@ Playable games and explorable scenes. Grouped by what you do in them.
 
 ### Action, RPG and adventure
 
+- [Skybound Press](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) — An Egret Rebuild 3D platformer where an ink fox crosses floating wooden type and collects seals to print a letter. GPT-6.3 Astra helped create its models, rigs, shaders, and UI. [Live demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/). [English showcase](https://cnedwin.github.io/PortedGamesEgret/?lang=en). (@cnedwin)
 - [Emberfall Hollow — pixel action RPG](https://x.com/Dimillian/status/2131495034520297508) — 2D pixel-art action RPG on a custom engine; all art drawn in code (3D-to-pixel), no image generation. Author names GPT-6.3 Astra. **[Live demo](https://emberfall-hollow-playtest.openai.chatgpt.site)** (@Dimillian)
 - [Moonpaws — pixel wolf adventure](https://x.com/alina_aalx/status/2131531872941355413) — Pixel-art RPG with a wolf cub, robot Chatty and northern lights; pure code, no image generation. Author names GPT-6.3 Astra. **[Live demo](https://moonpaws-northern-forest.alina3am.chatgpt.site)** (@alina_aalx)
 - [Vespers Requiem — gothic cathedral RPG](https://x.com/TokenGremlin/status/2131539183445446770) — Dark fantasy Three.js RPG with gothic cathedral, flooded courtyards and articulated knight; under one hour, 2% of $200 Pro quota. Author names GPT-6.3 Astra. **[Live demo](https://vespers-requiem.tokengremlin.chatgpt.site)** (@TokenGremlin)

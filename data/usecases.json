@@ -12789,5 +12789,17 @@
     "author": "@rahullsharmahq",
     "video_type": "video",
     "notes": "Scene recreation."
+  },
+  {
+    "demo_url": "https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/",
+    "stars": null,
+    "added": "2026-12-17",
+    "id": "cnedwin-skybound-press",
+    "title": "Skybound Press",
+    "url": "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3",
+    "source": "github",
+    "category": "games",
+    "author": "cnedwin",
+    "notes": "Edwin Chen documents GPT-6.3 Astra (Ultra) for original models, rigs, procedural textures, shaders, title lettering, and UI. The public game was added on 2026-12-15. English showcase: https://cnedwin.github.io/PortedGamesEgret/?lang=en"
   }
 ]
